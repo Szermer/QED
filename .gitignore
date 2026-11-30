@@ -1,6 +1,8 @@
 book
 .mcp.json
-anon-kode.DS_Store
+anon-kode
+.DS_Store
+.playwright-mcp/
 prototype/node_modules
 node_modules
 
